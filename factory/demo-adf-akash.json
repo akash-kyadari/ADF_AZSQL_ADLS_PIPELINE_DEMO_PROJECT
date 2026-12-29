@@ -1,0 +1,22 @@
+{
+	"name": "demo-adf-akash",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "crackoo231@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "japaneast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4c2e9f3e-035c-49f8-9758-98bfa010c9e0",
+		"tenantId": "98f2531c-ef28-4c7d-a0bb-68624c1fdcc0"
+	}
+}
